@@ -116,4 +116,4 @@ To complete this project, you need to create the following files and directories
 
 ## * 🚀 Live Demo*
 
- https://query-dashboard-data.vercel.app/ 
+-- https://query-dashboard-m2m5w5eyl-vaishnavis-projects-e7da2266.vercel.app/
